@@ -1,0 +1,21 @@
+{
+  "name": "memberdesk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A local-first university club user center with auditable account lifecycle decisions",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "demo": "node scripts/demo.mjs",
+    "demo:reset": "node scripts/demo.mjs --reset",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/check.mjs",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

@@ -1,0 +1,148 @@
+
+> memberdesk@1.0.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# (node:19778) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: AC01 registration validates input and stores a pending member with a password hash
+ok 1 - AC01 registration validates input and stores a pending member with a password hash
+  ---
+  duration_ms: 90.570958
+  type: 'test'
+  ...
+# Subtest: AC01 normalized duplicate emails remain unique under concurrent requests
+ok 2 - AC01 normalized duplicate emails remain unique under concurrent requests
+  ---
+  duration_ms: 71.067125
+  type: 'test'
+  ...
+# Subtest: AC08 public registration rejects privileged role and state fields
+ok 3 - AC08 public registration rejects privileged role and state fields
+  ---
+  duration_ms: 47.010625
+  type: 'test'
+  ...
+# Subtest: AC02 pending members can read their profile but not protected resources or admin APIs
+ok 4 - AC02 pending members can read their profile but not protected resources or admin APIs
+  ---
+  duration_ms: 95.618
+  type: 'test'
+  ...
+# Subtest: Authentication uses generic errors and HttpOnly SameSite cookies
+ok 5 - Authentication uses generic errors and HttpOnly SameSite cookies
+  ---
+  duration_ms: 109.798583
+  type: 'test'
+  ...
+# Subtest: AC03 approval gives the same existing session access after revalidation
+ok 6 - AC03 approval gives the same existing session access after revalidation
+  ---
+  duration_ms: 90.611708
+  type: 'test'
+  ...
+# Subtest: AC04 profile persists, rejects mass assignment, and never edits another account
+ok 7 - AC04 profile persists, rejects mass assignment, and never edits another account
+  ---
+  duration_ms: 113.684125
+  type: 'test'
+  ...
+# Subtest: AC04 stale profile saves are rejected without overwriting the first edit
+ok 8 - AC04 stale profile saves are rejected without overwriting the first edit
+  ---
+  duration_ms: 87.34475
+  type: 'test'
+  ...
+# Subtest: AC05 suspension revokes all sessions and blocks new sign-in
+ok 9 - AC05 suspension revokes all sessions and blocks new sign-in
+  ---
+  duration_ms: 140.883625
+  type: 'test'
+  ...
+# Subtest: AC05 login completing during suspension cannot create a usable session
+ok 10 - AC05 login completing during suspension cannot create a usable session
+  ---
+  duration_ms: 91.149583
+  type: 'test'
+  ...
+# Subtest: Reactivation requires a new session and rejected applications can reopen
+ok 11 - Reactivation requires a new session and rejected applications can reopen
+  ---
+  duration_ms: 118.024334
+  type: 'test'
+  ...
+# Subtest: AC06 lifecycle audit contains actor target reason and before/after states
+ok 12 - AC06 lifecycle audit contains actor target reason and before/after states
+  ---
+  duration_ms: 67.11825
+  type: 'test'
+  ...
+# Subtest: AC06 audit records reject updates and deletion at the database boundary
+ok 13 - AC06 audit records reject updates and deletion at the database boundary
+  ---
+  duration_ms: 42.404375
+  type: 'test'
+  ...
+# Subtest: Account state, session revocation and audit insertion roll back together on failure
+ok 14 - Account state, session revocation and audit insertion roll back together on failure
+  ---
+  duration_ms: 87.952875
+  type: 'test'
+  ...
+# Subtest: AC07 two conflicting decisions from the same version yield one success and one conflict
+ok 15 - AC07 two conflicting decisions from the same version yield one success and one conflict
+  ---
+  duration_ms: 65.204042
+  type: 'test'
+  ...
+# Subtest: State machine protects administrators and rejects invalid transitions and short reasons
+ok 16 - State machine protects administrators and rejects invalid transitions and short reasons
+  ---
+  duration_ms: 67.831292
+  type: 'test'
+  ...
+# Subtest: CSRF origin checks reject foreign and missing origins on mutations
+ok 17 - CSRF origin checks reject foreign and missing origins on mutations
+  ---
+  duration_ms: 47.50625
+  type: 'test'
+  ...
+# Subtest: Malformed JSON and oversized bodies are rejected before mutation
+ok 18 - Malformed JSON and oversized bodies are rejected before mutation
+  ---
+  duration_ms: 46.085333
+  type: 'test'
+  ...
+# Subtest: Login rate limiting is enforced for repeated account attempts
+ok 19 - Login rate limiting is enforced for repeated account attempts
+  ---
+  duration_ms: 212.069666
+  type: 'test'
+  ...
+# Subtest: Sign-out and session expiry reject old cookies
+ok 20 - Sign-out and session expiry reject old cookies
+  ---
+  duration_ms: 68.307625
+  type: 'test'
+  ...
+# Subtest: Search filters records without SQL injection and returns an explicit empty result
+ok 21 - Search filters records without SQL injection and returns an explicit empty result
+  ---
+  duration_ms: 66.57975
+  type: 'test'
+  ...
+# Subtest: AC10 file-backed records survive closing and reopening the database
+ok 22 - AC10 file-backed records survive closing and reopening the database
+  ---
+  duration_ms: 25.410375
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1899.422833

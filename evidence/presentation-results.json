@@ -1,0 +1,315 @@
+{
+  "date": "2026-11-24",
+  "passed": 15,
+  "checks": [
+    "All 18 English slides fit both 1600 × 900 and 1280 × 720; screenshots captured",
+    "Presenter opens a synchronized audience window; auto advance starts off",
+    "Current and next previews retain 16:9 at two laptop sizes",
+    "First, previous, next and last controls synchronize both windows",
+    "Speaker-note edits persist across slide navigation",
+    "Timer start, pause and reset work; rehearsal records time for multiple slides",
+    "Overview grid jumps to the chosen slide",
+    "All three presenter layout modes work",
+    "Audience black, white and frozen screens restore correctly",
+    "Laser selection and circle drawing work; circles synchronize and clear",
+    "Preflight passes audience, popup, fonts, images and 16:9 checks; fullscreen is a manual reminder",
+    "Opt-in auto advance moves slides, pauses in the grid and can be switched off",
+    "Disconnected audience can reopen and resynchronize; exit closes the audience",
+    "A blocked audience popup produces an explicit blocked state",
+    "No JavaScript errors or external requests during the deck rehearsal"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "geometry": [
+    {
+      "width": 1600,
+      "height": 900,
+      "slide": 1,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "slide": 2,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "slide": 3,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "slide": 4,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "slide": 5,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "slide": 6,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "slide": 7,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "slide": 8,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "slide": 9,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "slide": 10,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "slide": 11,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "slide": 12,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "slide": 13,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "slide": 14,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "slide": 15,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "slide": 16,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "slide": 17,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "slide": 18,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 1,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 2,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 3,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 4,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 5,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 6,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 7,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 8,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 9,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 10,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 11,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 12,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 13,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 14,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 15,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 16,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 17,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "slide": 18,
+      "bad": [],
+      "han": false,
+      "ratio": 1.7777777777777777
+    }
+  ],
+  "playwrightVersion": "1.62.1",
+  "browser": "151.0.7922.34"
+}

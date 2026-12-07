@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-24",
+  "pdfPageCounts": {
+    "MemberDesk SE499 Proposal.pdf": 1,
+    "MemberDesk Engineering Report.pdf": 5,
+    "MemberDesk SE499.pdf": 18
+  },
+  "pptxSlides": 18,
+  "pptxNotes": 18,
+  "language": "English user-facing app, documents, slides and presenter controls",
+  "visualReview": "All 18 HTML and PDF slide renders reviewed; proposal and report page renders reviewed. Portable Arial used in PPTX. Real audit screenshot includes its full heading.",
+  "htmlViewports": [
+    "1600x900",
+    "1280x720"
+  ],
+  "presenterCheckGroupsPassed": 15,
+  "mainTalkMinutes": 12.75,
+  "demoMinutesIncluded": 3,
+  "optionalAppendixSlides": 3,
+  "swissValidation": {
+    "errors": 0,
+    "warnings": 2,
+    "review": "Slides 8 and 15 contain full-height split background containers, which trigger the nav-safe measurement. Visible text fits both viewports and clears navigation in the inspected renders."
+  },
+  "presenterStaticValidation": {
+    "errors": 0,
+    "warnings": 1,
+    "review": "15 main slides have positive planned minutes; 3 optional appendices are excluded. Runtime explicitly excludes optional slides and displays a 12.8-minute total."
+  },
+  "limitations": [
+    "Actual projector hardware, microphone and personal video recording have not been tested.",
+    "No advisor approval or real-club validation is claimed."
+  ]
+}

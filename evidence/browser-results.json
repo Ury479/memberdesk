@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-24",
+  "passed": 12,
+  "checks": [
+    "Registration creates a pending account",
+    "Pending resource access is denied",
+    "Profile changes survive page reload",
+    "Account search has a usable empty state",
+    "Administrator approval updates the account",
+    "A stale review shows a conflict instead of overwriting",
+    "Approved member accesses protected resources",
+    "Suspension rejects an existing browser session",
+    "Suspended member cannot sign in again",
+    "Audit history closes the lifecycle with a reason",
+    "Mobile accounts and profile fit the viewport",
+    "English UI has no JavaScript errors or external requests"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "screenshotSource": "An isolated SQLite test instance with fictional club accounts. Actual browser captures.",
+  "browser": "151.0.7922.34",
+  "playwrightVersion": "1.62.1"
+}

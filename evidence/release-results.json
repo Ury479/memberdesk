@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-24",
+  "passed": 7,
+  "checks": [
+    "Archive contains all documents, deck formats, script and source, with no live database",
+    "All 22 integration tests pass from the clean extracted package",
+    "A first-run demo starts and passes its health endpoint without npm install",
+    "Documented credentials work and Maya starts Pending among five fixture accounts",
+    "The extracted package serves the complete local presentation",
+    "Reset refuses to delete the demonstration database while the server is running",
+    "After stopping the server, the isolated demonstration database resets successfully"
+  ],
+  "integrationPassed": 22,
+  "integrationFailed": 0,
+  "runtime": "v22.23.1"
+}
